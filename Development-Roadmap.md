@@ -18,4 +18,4 @@
 ### tks
 * Simpler implementation of `tk.Menu`
 * Key event translations
-* Separate default and minimal `Window` implementations### 
+* Separate default and minimal `Window` implementations
