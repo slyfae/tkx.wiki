@@ -12,7 +12,7 @@
 ## v0.2.0
 
 **CSS**
-* Support for id and class (`cl`) selectors
+* Support for id and class (`cl`) selectors &check;
 * Basic `display` layout support
 
 **tks**
