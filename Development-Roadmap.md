@@ -13,6 +13,7 @@
 
 **CSS**
 * Support for id and class (`cl`) selectors &check;
+* Support for CSS property inheritance &check;
 * Basic `display` layout support
 
 **tks**
